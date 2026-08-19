@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="권한이 있는 미디어 링크를 MP3 또는 MP4로 변환하는 바로변환" />
+  <title>바로변환 — 링크를 MP3·MP4로</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<main>
+  <nav class="nav" aria-label="주요 메뉴">
+    <a class="brand" href="#top"><span class="brand-mark"><i></i><i></i><i></i></span>바로변환</a>
+    <div class="nav-links"><a href="#how">이용 방법</a><a href="#faq">자주 묻는 질문</a></div>
+    <span class="badge"><span></span> 브라우저에서 안전하게</span>
+  </nav>
+  <section class="hero" id="top">
+    <div class="eyebrow"><span>●</span> 빠르고 간편한 미디어 변환</div>
+    <h1>링크 하나로,<br><em>원하는 파일 완성.</em></h1>
+    <p class="lead">내가 소유하거나 사용 권한이 있는 미디어 링크를<br class="desktop-break"> MP3 또는 MP4로 간편하게 변환하세요.</p>
+    <form class="converter" id="converter" novalidate>
+      <label for="media-url">미디어 링크</label>
+      <div class="url-field" id="url-field"><span class="link-icon">↗</span><input id="media-url" type="url" placeholder="https://example.com/media.mp4" aria-describedby="url-help"><button type="button" class="clear" id="clear" aria-label="링크 지우기">×</button></div>
+      <p class="field-note" id="url-help">직접 다운로드가 허용된 공개 미디어 URL을 사용해주세요.</p>
+      <p class="error" id="error" role="alert"></p>
+      <div class="options-row">
+        <fieldset><legend>파일 형식</legend><div class="segment"><button type="button" class="active" data-format="mp3"><b>♫</b> MP3 <small>오디오</small></button><button type="button" data-format="mp4"><b>▶</b> MP4 <small>비디오</small></button></div></fieldset>
+        <label class="quality">품질<select id="quality"><option>128 kbps</option><option>192 kbps</option><option selected>320 kbps</option></select></label>
+      </div>
+      <button class="convert" id="convert" type="submit"><span>변환 시작</span><b>→</b></button>
+      <div class="progress-card" id="progress" hidden aria-live="polite"><div><span>미디어를 변환하고 있어요</span><strong id="percent">8%</strong></div><div class="track"><i id="bar" style="width:8%"></i></div><small>창을 닫지 말고 잠시만 기다려주세요.</small></div>
+      <div class="done-card" id="done" hidden aria-live="polite"><div class="done-icon">✓</div><div><strong>변환이 완료됐어요</strong><span id="filename">sample-media.mp3 · 320 kbps</span></div><button type="button" id="download">다운로드</button></div>
+    </form>
+  </section>
+  <section class="steps" id="how"><p class="section-kicker">HOW IT WORKS</p><h2>세 단계면 충분해요</h2><div class="step-grid">
+    <article><span>01</span><div class="step-icon">↗</div><h3>링크 붙여넣기</h3><p>변환할 미디어의 직접 링크를 입력하세요.</p></article>
+    <article><span>02</span><div class="step-icon">⌁</div><h3>형식과 품질 선택</h3><p>MP3 또는 MP4와 원하는 품질을 고르세요.</p></article>
+    <article><span>03</span><div class="step-icon">↓</div><h3>파일 다운로드</h3><p>변환이 끝나면 기기에 바로 저장하세요.</p></article>
+  </div></section>
+  <section class="notice" id="faq"><div><span>i</span><p><strong>권리가 있는 콘텐츠만 이용해주세요.</strong> 이 서비스는 본인이 소유하거나 다운로드·변환 허가를 받은 미디어를 위한 도구입니다.</p></div></section>
+  <footer><a class="brand" href="#top"><span class="brand-mark"><i></i><i></i><i></i></span>바로변환</a><p>© 2026 Baro Convert. 간단하고 안전한 미디어 변환.</p></footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
