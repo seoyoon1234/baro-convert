@@ -109,9 +109,6 @@ export default function Home() {
           </div>}
         </form>
 
-        <div className="trust-row">
-          <span>✓ 회원가입 없음</span><span>✓ 변환 후 자동 삭제</span><span>✓ 모바일 지원</span>
-        </div>
       </section>
 
       <section className="steps" id="how">
